@@ -1,0 +1,28 @@
+/* 3D 종이 인형 장면(첫 사건). 도트 화면의 규칙은 globals.css에 그대로 둔다. */
+.paper-stage{width:100%;aspect-ratio:800/440;max-height:560px;background:#4a5f94}
+.paper-stage .world-canvas{width:100%;height:100%;max-height:none;aspect-ratio:auto;image-rendering:auto}
+.viewport.paper:after{display:none}
+.viewport.paper .map-pin,.viewport.paper .hotspot{font-size:12px;border-radius:8px;transform:translate(-50%,-100%)}
+.viewport.paper .map-pin.pin-one,.viewport.paper .map-pin.pin-two,.viewport.paper .map-pin.pin-court{transition:none}
+.viewport.paper .dialogue p{font-size:14px}
+.viewport.paper .portrait{width:72px;height:78px;background:#8ea6c9;align-items:flex-end}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.law-banner.paper{height:320px}
+.law-banner.paper .paper-stage{height:100%;aspect-ratio:auto;max-height:none}
+.paper-object{height:170px;max-width:80%;object-fit:contain;position:relative}
+.paper-date{position:absolute;bottom:14px;right:18px;background:#fff7e2;color:#a53426;padding:6px 12px;border-radius:6px;font-size:18px}
+.pixel-cinema:has(.paper-actor){position:relative;min-height:300px;overflow:hidden}
+.paper-actor{position:absolute;top:18px;left:0;right:0;margin:auto;height:430px;max-width:none;animation:paper-in .35s ease-out;filter:drop-shadow(6px 6px 0 #0d1b2566)}
+.pixel-cinema:has(.paper-actor) strong{position:absolute;left:0;right:0;bottom:14px;text-align:center;z-index:1}
+
+@keyframes paper-in{from{transform:translateX(-60px) rotateY(80deg);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:600px){
+  .paper-stage{height:300px;aspect-ratio:auto}
+  .viewport.paper .map-pin,.viewport.paper .hotspot{font-size:11px;padding:6px 8px}
+  .viewport.paper .dialogue p{font-size:13px}
+  .viewport.paper .portrait{width:52px;height:58px}
+  .law-banner.paper{height:190px}
+  .pixel-cinema:has(.paper-actor){min-height:230px}
+  .paper-actor{top:12px;height:330px}
+}
+@media(prefers-reduced-motion:reduce){.paper-actor{animation:none}}
