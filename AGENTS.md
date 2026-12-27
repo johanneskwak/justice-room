@@ -15,6 +15,7 @@
 - `src/lib/lawcases.ts` — 위 설정을 시나리오 `code`로 등록하고 조문 카드를 합칩니다. **새 사건은 여기에 등록**
 - `src/lib/store.ts` — 게임 규칙(Zustand + 저장/검증). 화면 코드 없이 테스트됩니다
 - `src/components/Game.tsx`(조사·인벤토리·결과), `LawTrial.tsx`(조문 퍼즐 5단계), `World.tsx`(Canvas)
+- `src/components/World3D.tsx`(Three.js 3D 장면), `src/lib/paper.ts`(사건별 건물·소품·인물 설정), `public/paper/`(그림). `WorldStage.tsx`가 3D와 도트 화면 중 하나를 고릅니다. WebGL2가 없거나 주소에 `?classic`을 붙이면 도트 화면이 나옵니다
 - `tests/game.test.ts` — 5개 사건 전체 경로, 오답·함정, 저장값 검증
 
 ## 조문 퍼즐 규칙
